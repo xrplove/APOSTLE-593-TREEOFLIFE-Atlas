@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 372" role="img" aria-label="The same cosine of 0.80 falls at a different point on each model's usable range, from 0.77 of the way up in All-MiniLM to 0.08 in Snowflake Arctic Embed">
 <title>Where a cosine of 0.80 falls in six models</title>
 <style>
-  .bg{fill:#fffdf8}.ink{fill:#141518}.mut{fill:#5b5d66}
-  .dead{fill:#ece5d8}.live{fill:#a8977a}.mark{stroke:#7c2d37}.marktx{fill:#7c2d37}
+  .bg{fill:#ffffff}.ink{fill:#141518}.mut{fill:#5b5d66}
+  .dead{fill:#eeeef1}.live{fill:#8e8e99}.mark{stroke:#7c2d37}.marktx{fill:#7c2d37}
   text{font-family:"Source Serif 4",Georgia,serif}
   .lbl{font-size:13px}.num{font-family:"IBM Plex Mono",Menlo,monospace;font-size:10.5px}
   .hd{font-family:"IBM Plex Mono",Menlo,monospace;font-size:10px;letter-spacing:.09em}
   @media (prefers-color-scheme: dark){
-    .bg{fill:#141518}.ink{fill:#f6f2e9}.mut{fill:#9a9ca6}
+    .bg{fill:#141518}.ink{fill:#f4f4f6}.mut{fill:#9a9ca6}
     .dead{fill:#1e2025}.live{fill:#595d68}.mark{stroke:#d16170}.marktx{fill:#d16170}
   }
 </style>

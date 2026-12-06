@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" role="img" aria-label="Sociology battery: a statement sits nearer its own reversal than an unrelated attribute, across twelve models">
 <title>Reversal versus unrelated attribute, twelve models</title>
 <style>
-  .bg{fill:#fffdf8}.ink{fill:#141518}.mut{fill:#5b5d66}.rule{stroke:#e2d9c8}
-  .rev{fill:#7c2d37}.ctl{fill:#b9ad96}
+  .bg{fill:#ffffff}.ink{fill:#141518}.mut{fill:#5b5d66}.rule{stroke:#e3e3e6}
+  .rev{fill:#7c2d37}.ctl{fill:#c3c3cb}
   text{font-family:"Source Serif 4",Georgia,serif}
   .lbl{font-size:13px}.num{font-family:"IBM Plex Mono",Menlo,monospace;font-size:10.5px}
   .hd{font-family:"IBM Plex Mono",Menlo,monospace;font-size:10px;letter-spacing:.09em}
   @media (prefers-color-scheme: dark){
-    .bg{fill:#141518}.ink{fill:#f6f2e9}.mut{fill:#9a9ca6}.rule{stroke:#2c2e34}
+    .bg{fill:#141518}.ink{fill:#f4f4f6}.mut{fill:#9a9ca6}.rule{stroke:#2c2e34}
     .rev{fill:#d16170}.ctl{fill:#5f5a4e}
   }
 </style>
